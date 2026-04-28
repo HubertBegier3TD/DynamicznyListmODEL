@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="TaskManager">
+  <grid id="27dc6" binding="panel1" default-binding="true" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="500" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="1c224" binding="JPanelNorth" layout-manager="BorderLayout" hgap="0" vgap="0">
+        <constraints border-constraint="North"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="5e3c0" class="javax.swing.JTextField" binding="taskField">
+            <constraints border-constraint="South"/>
+            <properties/>
+          </component>
+          <component id="37e38" class="javax.swing.JButton" binding="addButton">
+            <constraints border-constraint="North"/>
+            <properties>
+              <text value="dodaj"/>
+              <verticalAlignment value="0"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="4e5b" binding="JPanelSouth" layout-manager="BorderLayout" hgap="0" vgap="0">
+        <constraints border-constraint="South"/>
+        <properties>
+          <minimumSize width="10" height="10"/>
+          <preferredSize width="30" height="30"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="4e7f6" class="javax.swing.JLabel" binding="counterLabel">
+            <constraints border-constraint="West"/>
+            <properties>
+              <text value="Label"/>
+            </properties>
+          </component>
+          <component id="3cce" class="javax.swing.JButton" binding="deleteButton">
+            <constraints border-constraint="East"/>
+            <properties>
+              <text value="usun"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <scrollpane id="63ae7">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="866a" class="javax.swing.JList" binding="taskList">
+            <constraints/>
+            <properties/>
+          </component>
+        </children>
+      </scrollpane>
+    </children>
+  </grid>
+</form>
